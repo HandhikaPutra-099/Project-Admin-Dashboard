@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">◆</div>
+                <div><h1>Workspace</h1><p>Admin dashboard</p></div>
+            </div>
+            <nav class="menu" aria-label="Main navigation">
+                <p class="menu-label">Overview</p>
+                <button class="menu-item active" data-section="Dashboard"><span>▦</span>Dashboard</button>
+                <button class="menu-item" data-section="Home"><span>⌂</span>Home</button>
+                <button class="menu-item" data-section="Profile"><span>◉</span>Profile</button>
+                <button class="menu-item" data-section="Messages"><span>✉</span>Messages <b>4</b></button>
+                <p class="menu-label">Manage</p>
+                <button class="menu-item" data-section="History"><span>◷</span>History</button>
+                <button class="menu-item" data-section="Tasks"><span>✓</span>Tasks</button>
+                <button class="menu-item" data-section="Communities"><span>♧</span>Communities</button>
+                <p class="menu-label">Support</p>
+                <button class="menu-item" data-section="Settings"><span>⚙</span>Settings</button>
+                <button class="menu-item" data-section="Support"><span>?</span>Support</button>
+                <button class="menu-item" data-section="Privacy"><span>⌑</span>Privacy</button>
+            </nav>
+            <div class="sidebar-footer"><span class="online-dot"></span><span>All systems operational</span></div>
+        </aside>
+        <main class="content">
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">Wednesday, July 22, 2026</p><h2>Good morning, Sauron</h2>
+                </div>
+                <div class="header-actions">
+                    <label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="Search projects..." aria-label="Search projects"></label>
+                    <button class="icon-button" title="Notifications" aria-label="Notifications">♢<span class="notification-dot"></span></button>
+                    <div class="profile"><div class="avatar">S</div><div><strong>SAURON</strong><small>Administrator</small></div></div>
+                </div>
+            </header>
+            <section class="welcome-row">
+                <div><h3 id="section-title">My projects</h3><p class="section-subtitle">Track your team's work and keep momentum going.</p></div>
+                <div class="quick-actions"><button class="button secondary" data-action="Upload">↑ <span>Upload</span></button><button class="button secondary" data-action="Share">↗ <span>Share</span></button><button class="button primary" data-action="New">+ <span>New project</span></button></div>
+            </section>
+            <section class="project-grid" id="project-grid">
+                <article class="project-card" data-project="Design system"><div class="project-card-top"><img src="image/Design System.jpg" alt=""><button class="card-action favorite" aria-label="Favorite Design system">☆</button></div><div><h3>Design system</h3><p>A flexible component library for the next generation of products.</p></div><div class="project-card-bottom"><div class="members"><span>AN</span><span>MC</span><span>+3</span></div><div class="card-links"><button aria-label="Share project">↗</button><button aria-label="Bookmark project">♧</button></div></div></article>
+                <article class="project-card" data-project="Mobile app"><div class="project-card-top"><img src="image/Mobile App.jpg" alt=""><button class="card-action favorite" aria-label="Favorite Mobile app">☆</button></div><div><h3>Mobile app</h3><p>Making everyday banking simple, secure, and genuinely delightful.</p></div><div class="project-card-bottom"><div class="members"><span>OD</span><span>TK</span><span>+4</span></div><div class="card-links"><button aria-label="Share project">↗</button><button aria-label="Bookmark project">♧</button></div></div></article>
+                <article class="project-card" data-project="Marketing site"><div class="project-card-top"><img src="image/Marketing Site.jpg" alt=""><button class="card-action favorite" aria-label="Favorite Marketing site">☆</button></div><div><h3>Marketing site</h3><p>Clear stories, confident visuals, and a sharper path to conversion.</p></div><div class="project-card-bottom"><div class="members"><span>JL</span><span>RS</span><span>+2</span></div><div class="card-links"><button aria-label="Share project">↗</button><button aria-label="Bookmark project">♧</button></div></div></article>
+            </section>
+            <section class="lower-grid">
+                <div class="panel announcements"><div class="panel-header"><h3>Announcements</h3><button class="more-button" aria-label="More announcements">•••</button></div><div class="announcement-list"><article><span class="notice-icon orange">!</span><div><strong>Site Maintenance</strong><p>Scheduled for July 25, 02:00 - 04:00 UTC</p></div><span class="arrow">›</span></article><article><span class="notice-icon blue">✦</span><div><strong>Community Day</strong><p>Join the conversation this Friday</p></div><span class="arrow">›</span></article><article><span class="notice-icon green">✓</span><div><strong>Updated Privacy Policy</strong><p>Take a moment to review the changes</p></div><span class="arrow">›</span></article></div></div>
+                <div class="panel trending"><div class="panel-header"><h3>Trending</h3><button class="more-button" aria-label="More trending activity">•••</button></div><div class="trending-list"><article><span class="trend-avatar purple">GA</span><div><strong>@gandalf</strong><p>Created new project</p></div><span class="trend-time">2m</span></article><article><span class="trend-avatar gold">AR</span><div><strong>@aragorn</strong><p>Completed task</p></div><span class="trend-time">18m</span></article><article><span class="trend-avatar pink">FR</span><div><strong>@frodo</strong><p>Shared project</p></div><span class="trend-time">1h</span></article></div></div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
